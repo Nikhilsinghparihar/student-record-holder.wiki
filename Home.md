@@ -87,10 +87,10 @@ button {
   cursor: pointer;
 }
 
-.delete {
+button.delete {
   background-color: red;
 }
-.edit {
+button.edit {
   background-color: orange;
 }
 
@@ -99,9 +99,10 @@ table {
   border-collapse: collapse;
 }
 
-table, th , td {
+table, th, td {
   border: 1px solid #2c3e50;
   padding: 10px;
   text-align: center;
 }
+
 */
